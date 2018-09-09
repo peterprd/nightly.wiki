@@ -1,6 +1,6 @@
 # Developer Guide(English)
 
-You can upload your tweaks, themes and etc If you are Nexus Repository Developer.
+You can upload your packages If you are Nexus Repository Developer.
 To be a developer of Nexus Repository, Follow below.
 
 # # 
@@ -15,7 +15,9 @@ To be a developer of Nexus Repository, Follow below.
 
 2. DM @iosnexusrepo on twitter or email djpeter@outlook.com with this form.
 
-Tweaks(Themes) Name:  
+Package Name:  
+Author:  
+E-mail:  
 Version:  
 Description:  
 .deb link:  
@@ -24,7 +26,9 @@ BundleID:
 Link(Optional):  
 
 #### Example
-Tweaks(Themes) Name: LiveFish  
+Package Name: LiveFish  
+Author: PeterDev  
+E-mail: djperter@icloud.com  
 Version: 1.2  
 Description: Bring back Fish Live Wallpapers.  
 .deb link: https://github.com/peterprd/nightly/raw/master/debs/com.peterdev.livefish_1.2_iphoneos-arm.deb  
