@@ -30,7 +30,7 @@ Description: Bring back Fish Live Wallpapers.
 .deb link: https://github.com/peterprd/nightly/raw/master/debs/com.peterdev.livefish_1.2_iphoneos-arm.deb  
 Screenshots: https://github.com/peterprd/nightly/raw/master/depictions/com.peterdev.livefish/screenshots/pic0.jpg  
 BundleID: com.peterdev.livefish  
-Link(Optional): https://github.com/peterprd/, https://twitter.com/iosnexusrepo/  
+Link(Optional): https://github.com/peterprd/, https://twitter.com/iospeterdev/  
   
 You can add only these link.  
 - Youtube  
